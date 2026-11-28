@@ -36,11 +36,11 @@ def cover_art():
         x = 430 + 300 * math.cos(a); y = 380 + 300 * math.sin(a)
         b.append('<g transform="translate(%.0f,%.0f)"><rect x="-36" y="-36" width="72" height="72" rx="20" fill="%s"/><g transform="translate(-20,-20) scale(.625)">%s</g></g>' % (x, y, col, icon(ic, INK, col)))
     # prompt window
-    b.append('<g transform="rotate(-6 210 520)">')
-    b.append(window(40, 430, 330, 190, WHITE, INK, 20, ""))
-    b.append(t(350, 490, 22, "تصرّف كخبير...", INK, 800, "end"))
-    b.append(lines(70, 508, 280, 3, 18, "#CFC6EE", 8, .55))
-    b.append('<rect x="70" y="566" width="120" height="34" rx="17" fill="%s"/>' % VIO + t(130, 589, 17, "إرسال ↵", WHITE, 800))
+    b.append('<g transform="rotate(-6 160 560)">')
+    b.append(window(10, 470, 300, 180, WHITE, INK, 20, ""))
+    b.append(t(285, 532, 22, "تصرّف كخبير...", INK, 800, "end"))
+    b.append(lines(35, 552, 250, 3, 18, "#CFC6EE", 8, .55))
+    b.append('<rect x="35" y="606" width="120" height="34" rx="17" fill="%s"/>' % VIO + t(95, 629, 17, "إرسال", WHITE, 800))
     b.append('</g>')
     b.append(bot(360, 200, 1.55, INK, INK, LIME, "happy"))
     # answer bubble

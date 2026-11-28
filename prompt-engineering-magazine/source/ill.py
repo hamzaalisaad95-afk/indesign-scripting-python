@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Vector illustration library for the magazine (bold, modern, flat + gradients)."""
-import itertools, math, random
+import itertools, math, random, re
 
 INK = "#120E2A"; PAPER = "#FBF8F2"; VIO = "#6B2BFF"; LIME = "#C6F432"; CORAL = "#FF5A47"
 CYAN = "#16C5F0"; AMBER = "#FFB21E"; PINK = "#FF3D9A"; MINT = "#2EE6A6"; SKY = "#ECE7FF"
@@ -20,7 +20,11 @@ def lin(id_, c1, c2, x2=1, y2=1):
 def rad(id_, c1, c2):
     return '<radialGradient id="%s" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s" stop-opacity="0"/></radialGradient>' % (id_, c1, c2)
 
+_AR = re.compile(r"[\u0600-\u06FF]")
 def t(x, y, s, txt, fill=INK, w=800, anchor="middle", fam="Cairo", extra=""):
+    if _AR.search(txt):  # Arabic: render RTL so punctuation/numbers sit on the correct side
+        anchor = {"end": "start", "start": "end"}.get(anchor, anchor)
+        extra += ' direction="rtl" unicode-bidi="embed"'
     return '<text x="%s" y="%s" font-family="%s" font-weight="%s" font-size="%s" fill="%s" text-anchor="%s" %s>%s</text>' % (x, y, fam, w, s, fill, anchor, extra, txt)
 
 def sparkle(x, y, s, c=LIME):

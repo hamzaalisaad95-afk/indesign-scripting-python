@@ -33,28 +33,34 @@ def cover():
              '<svg class="full" viewBox="0 0 216 303" preserveAspectRatio="none" style="width:100%%;height:100%%;opacity:.09">%s</svg>') % (
         "".join('<line x1="%d" y1="0" x2="%d" y2="303" stroke="#fff" stroke-width=".25"/>' % (x, x) for x in range(0, 217, 12)) +
         "".join('<line x1="0" y1="%d" x2="216" y2="%d" stroke="#fff" stroke-width=".25"/>' % (y, y) for y in range(0, 304, 12)))
-    body = '''
-<div style="position:absolute;inset:0;padding:16mm 15mm 14mm;display:flex;flex-direction:column;color:#fff">
-  <div style="display:flex;justify-content:space-between;align-items:center">
-    <span style="font:800 9pt Cairo;background:#C6F432;color:#120E2A;padding:1.2mm 4mm;border-radius:6mm">دليل تعليمي عام لكل المهتمين والمستخدمين والطلاب</span>
-    <span style="font:700 8pt Mono;color:#C6F432;direction:ltr">VOL.01 · 2026</span>
+    body = """
+<div style="position:absolute;inset:0;padding:16mm 15mm 13mm;display:flex;flex-direction:column;color:#fff">
+  <div style="display:flex;justify-content:flex-start">
+    <span style="font:800 9.5pt/1 Cairo;background:#C6F432;color:#120E2A;padding:2mm 4.5mm;border-radius:6mm">دليل تعليمي عام لكل المهتمين والمستخدمين والطلاب</span>
   </div>
-  <div style="margin-top:9mm;font:900 25pt/1 Cairo;color:#B9AEF0">الدليل العملي لـ</div>
-  <div style="font:900 86pt/1.02 Cairo;letter-spacing:-2px;margin-top:1mm">هندسة<br><span style="color:#C6F432">الأوامر</span></div>
-  <div style="display:flex;align-items:center;gap:4mm;margin-top:3mm">
-    <span style="font:700 17pt Mono;direction:ltr;color:#fff;border:.6mm solid #fff;border-radius:3mm;padding:.6mm 3mm">Prompt Engineering_</span>
+  <div style="position:relative;margin-top:10mm">
+    <div style="font:900 92pt/1.12 Cairo;letter-spacing:0">هندسة</div>
+    <div style="font:900 92pt/1.12 Cairo;letter-spacing:0;color:#C6F432;margin-top:-2mm">الأوامر</div>
+    <div style="position:absolute;top:2mm;left:0;width:44mm;height:44mm;border-radius:50%%;background:#FF3D9A;transform:rotate(-10deg);box-shadow:0 0 0 2mm #120E2A,0 0 0 2.8mm #FF3D9A;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2mm;text-align:center;color:#fff">
+      <div style="font:900 17pt/1.15 Cairo">دخل إضافي</div>
+      <div style="width:16mm;height:.6mm;background:#fff;opacity:.7;border-radius:1mm"></div>
+      <div style="font:800 10pt/1.35 Cairo">وحتى تكسب<br>المال!</div>
+    </div>
   </div>
-  <div style="font:700 13.5pt/1.6 Cairo;margin-top:4mm;max-width:120mm;color:#E7E2FF">في الذكاء الاصطناعي للمبتدئين — من الصفر إلى الاستخدام الواعي والعملي في الدراسة والعمل والحياة اليومية</div>
-  <div style="flex:1;position:relative;margin:2mm -8mm 3mm">
+  <div style="margin-top:7mm;display:flex">
+    <span style="font:700 16pt/1 Mono;direction:ltr;unicode-bidi:isolate;color:#fff;border:.6mm solid #fff;border-radius:3mm;padding:2mm 4mm">(Prompt Engineering)</span>
+  </div>
+  <div style="font:800 15.5pt/1.55 Cairo;margin-top:6mm;max-width:150mm;color:#fff;text-wrap:balance">الدليل العملي لهندسة الأوامر في الذكاء الاصطناعي للمبتدئين</div>
+  <div style="font:500 11.5pt/1.7 Plex;margin-top:2mm;max-width:135mm;color:#CFC7F5;text-wrap:balance">من الصفر إلى الاستخدام الواعي والعملي في الدراسة والعمل والحياة اليومية</div>
+  <div style="flex:1;position:relative;margin:3mm -8mm 4mm;min-height:0">
     <div class="fillsvg" style="position:absolute;inset:0">%s</div>
-    <div style="position:absolute;top:6mm;left:6mm;width:40mm;height:40mm;border-radius:50%%;background:#FF3D9A;display:grid;place-items:center;transform:rotate(-12deg);text-align:center;font:900 13pt/1.25 Cairo;color:#fff;box-shadow:0 0 0 2mm #120E2A,0 0 0 2.8mm #FF3D9A">+ دخل<br>إضافي<br><span style="font-size:9pt">حتى تكسب المال!</span></div>
-    <div style="position:absolute;bottom:10mm;right:8mm;background:#fff;color:#120E2A;border-radius:4mm;padding:2.5mm 4mm;font:900 11pt Cairo;transform:rotate(3deg);box-shadow:1.5mm 1.5mm 0 #C6F432">35 قالباً جاهزاً للنسخ</div>
+    <div style="position:absolute;bottom:4mm;right:10mm;background:#fff;color:#120E2A;border-radius:4mm;padding:2.5mm 4.5mm;font:900 11.5pt/1.2 Cairo;transform:rotate(3deg);box-shadow:1.5mm 1.5mm 0 #C6F432">35 قالباً جاهزاً للنسخ</div>
   </div>
-  <div style="display:flex;justify-content:space-between;align-items:flex-end;border-top:.5mm solid rgba(255,255,255,.25);padding-top:4mm">
-    <div><div style="font:700 8.5pt Cairo;color:#B9AEF0">تأليف</div><div style="font:900 17pt Cairo">الأستاذ حمزة علي</div></div>
-    <div style="display:flex;gap:2mm">%s</div>
+  <div style="display:flex;justify-content:space-between;align-items:center;border-top:.5mm solid rgba(255,255,255,.25);padding-top:4mm">
+    <div><div style="font:700 9pt/1.4 Cairo;color:#B9AEF0">تأليف</div><div style="font:900 18pt/1.3 Cairo">الأستاذ حمزة علي</div></div>
+    <div style="display:flex;gap:2.5mm">%s</div>
   </div>
-</div>''' % (cover_art(), "".join('<span style="width:9mm;height:9mm;border-radius:2.5mm;background:%s;display:grid;place-items:center">%s</span>' % (c, icon_svg(i, INK, c)) for i, c in [("mask", LIME), ("target", CYAN), ("image", PINK), ("shield", AMBER)]))
+</div>""" % (cover_art(), "".join('<span style="width:9mm;height:9mm;border-radius:2.5mm;background:%s;display:grid;place-items:center">%s</span>' % (c, icon_svg(i, INK, c)) for i, c in [("mask", LIME), ("target", CYAN), ("image", PINK), ("shield", AMBER)]))
     rec("cover")
     add(0, {"bleed": bleed, "body": body}, kind="cover", dark=True, folio=False, rh=False, doc_image=True, title="الغلاف الأمامي")
 

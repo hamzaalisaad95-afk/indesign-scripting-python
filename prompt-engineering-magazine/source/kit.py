@@ -73,7 +73,7 @@ p{font-size:10.6pt;line-height:1.85;margin-bottom:2.2mm;text-align:justify}
 p.lead{font:500 12pt/1.8 Plex;color:#2B2547}
 p.big{font:600 13.5pt/1.75 Plex}
 b{font-weight:700}
-mark{background:linear-gradient(transparent 55%,var(--lime) 55%);color:inherit;padding:0 .5mm}
+mark{background:#E4FBA8;color:inherit;padding:.2mm 1mm;border-radius:1mm;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .lat{white-space:nowrap;font-family:Mono;font-size:.86em;direction:ltr;unicode-bidi:isolate;color:var(--vio);font-weight:700}
 .dark .lat,.sheet.dark .lat{color:var(--lime)}
 ul.bul{list-style:none;margin:1mm 0 2mm}

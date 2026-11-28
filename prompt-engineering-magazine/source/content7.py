@@ -189,7 +189,7 @@ def back_cover():
     body = '''
 <div style="position:absolute;inset:0;padding:18mm 16mm 14mm;display:flex;flex-direction:column;color:#fff">
   <div style="font:900 11pt Cairo;color:#C6F432">هندسة الأوامر · Prompt Engineering</div>
-  <div style="font:900 30pt/1.25 Cairo;margin-top:3mm">لماذا يحصل شخص على إجابات <span style="color:#C6F432">مذهلة</span>،<br>وآخر على إجابات <span style="color:#9C97AE">عادية</span>؟</div>
+  <div style="font:900 25pt/1.4 Cairo;margin-top:3mm">لماذا يحصل شخص على إجابات <span style="color:#C6F432">مذهلة</span>،<br>وآخر على إجابات <span style="color:#9C97AE">عادية</span>؟</div>
   <div style="font:500 12pt/1.8 Plex;color:#DDD8F0;margin-top:4mm">السر ليس في البرمجة ولا في الشهادات التقنية، بل في مهارة تواصل واحدة بسيطة وقوية: <b style="color:#fff">فن صياغة الطلب</b>. هذا الدليل العملي يأخذك من الصفر إلى الاستخدام الواعي والعملي للذكاء الاصطناعي في دراستك وعملك وحياتك اليومية — وحتى تكسب منه المال وتحصل على دخل إضافي.</div>
   <div style="margin-top:6mm;font:900 12pt Cairo;color:#C6F432">ستتعلّم في هذا الكتاب:</div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:2mm 6mm;margin-top:2mm">%s</div>

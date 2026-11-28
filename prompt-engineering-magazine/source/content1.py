@@ -38,7 +38,7 @@ def predict_scene():
         y = 180 + i * 46
         b.append('<rect x="40" y="%d" width="230" height="30" rx="10" fill="#2A2350"/>' % y)
         b.append('<rect x="%d" y="%d" width="%d" height="30" rx="10" fill="%s"/>' % (270 - 230 * p, y, 230 * p, c))
-        b.append(t(262, y + 21, 15, w, INK if p > .3 else WHITE, 800, "end"))
+        b.append(t(262, y + 21, 15, w, INK if p > .6 else WHITE, 800, "end"))
         b.append(t(28, y + 21, 14, "%d%%" % (p * 100), WHITE, 700, "end", "Mono"))
     b.append(t(40, 160, 16, "③ يتنبأ بأفضل تسلسل من الكلمات", "#B9AEF0", 700, "start"))
     return svg(800, 330, "".join(b))
