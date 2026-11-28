@@ -199,6 +199,7 @@ def back_cover():
     <div><div style="font:700 8.5pt Cairo;color:#B9AEF0">تأليف</div><div style="font:900 16pt Cairo">الأستاذ حمزة علي</div><div style="font:600 9pt Plex;color:#B9AEF0">دليل تعليمي عام لكل المهتمين والمستخدمين والطلاب</div></div>
     <div style="width:42mm;height:24mm;background:#fff;border-radius:2mm;display:grid;place-items:center;font:700 7pt Cairo;color:#9C97AE">مساحة الباركود / ISBN</div>
   </div>
+  <div style="margin-top:3.5mm;font:500 7pt/1.6 Plex;color:#8F88B5">Google Gemini وClaude وChatGPT وDeepSeek وHiggsfield علامات تجارية مملوكة لأصحابها، وتُذكر في هذا الكتاب للتعريف فقط دون أي ارتباط أو رعاية.</div>
 </div>''' % ("".join('<div style="display:flex;gap:2mm;font:600 9.8pt/1.55 Plex"><span style="color:#C6F432;font-weight:900">✦</span>%s</div>' % l for l in learn), back_art())
     rec("cover")
     add(0, {"bleed": bleed, "body": body}, kind="cover", dark=True, folio=False, rh=False, doc_image=True, title="الغلاف الخلفي")

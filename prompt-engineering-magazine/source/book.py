@@ -26,6 +26,25 @@ def add(ch, inner, kind="content", dark=False, folio=True, rh=True, bg=None, doc
 def reset():
     kit.DOC.clear()
 
+# =================================================================== AI LOGOS
+import os as _os, re as _re
+_LOGO_DIR = _os.path.join(_os.path.dirname(__file__), "logos")
+def _logo(fn):
+    s = open(_os.path.join(_LOGO_DIR, fn)).read()
+    s = _re.sub(r'\s(height|width|style)="[^"]*"', "", s, count=3)
+    return s.replace("<svg", '<svg width="100%" height="100%"', 1).replace('fill="currentColor"', 'fill="#000000"')
+
+def ai_logos():
+    items = [("gemini-color.svg", "Gemini"), ("claude-color.svg", "Claude"), ("openai.svg", "ChatGPT"), ("deepseek-color.svg", "DeepSeek"), (None, "Higgsfield")]
+    out = []
+    for fn, name in items:
+        inner = ('<span style="width:8.6mm;height:8.6mm;display:block">%s</span>' % _logo(fn)) if fn else \
+                '<span style="font:800 7pt/1 Mono;color:#120E2A;letter-spacing:-.2px">Higgs<br>field</span>'
+        out.append('<div style="display:flex;flex-direction:column;align-items:center;gap:1mm">'
+                   '<span style="width:13mm;height:13mm;border-radius:3.4mm;background:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 0 0 .4mm rgba(255,255,255,.25)">%s</span>'
+                   '<span style="font:700 7.2pt/1 Plex;color:#E7E2FF">%s</span></div>' % (inner, name))
+    return "".join(out)
+
 # =================================================================== COVER
 def cover():
     reset()
@@ -58,9 +77,12 @@ def cover():
   </div>
   <div style="display:flex;justify-content:space-between;align-items:center;border-top:.5mm solid rgba(255,255,255,.25);padding-top:4mm">
     <div><div style="font:700 9pt/1.4 Cairo;color:#B9AEF0">تأليف</div><div style="font:900 18pt/1.3 Cairo">الأستاذ حمزة علي</div></div>
-    <div style="display:flex;gap:2.5mm">%s</div>
+    <div style="display:flex;flex-direction:column;align-items:flex-end;gap:1.6mm">
+      <div style="font:700 8pt/1.2 Cairo;color:#B9AEF0">للاستخدام مع أشهر أدوات الذكاء الاصطناعي</div>
+      <div style="display:flex;gap:2.6mm;direction:ltr">%s</div>
+    </div>
   </div>
-</div>""" % (cover_art(), "".join('<span style="width:9mm;height:9mm;border-radius:2.5mm;background:%s;display:grid;place-items:center">%s</span>' % (c, icon_svg(i, INK, c)) for i, c in [("mask", LIME), ("target", CYAN), ("image", PINK), ("shield", AMBER)]))
+</div>""" % (cover_art(), ai_logos())
     rec("cover")
     add(0, {"bleed": bleed, "body": body}, kind="cover", dark=True, folio=False, rh=False, doc_image=True, title="الغلاف الأمامي")
 
